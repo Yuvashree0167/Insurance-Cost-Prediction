@@ -39,10 +39,10 @@ logger = logging.getLogger(__name__)
 # ---------- Load ----------
 logger.info("Dataset loading started")
 try:
-    dataset = pd.read_csv("data\insurance.csv", low_memory=False)
+    dataset = pd.read_csv("data/insurance.csv", low_memory=False)
     logger.info("Dataset loaded successfully")
 except FileNotFoundError:
-    logger.error("genres_v2.csv not found. Check the file name and folder.")
+    logger.error("insurance.csv not found. Check the file name and folder")
     raise
 except Exception:
     logger.exception("Failed to load dataset")
